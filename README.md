@@ -1,0 +1,2 @@
+# baslangic
+Organizasyon başlangıç deposu
